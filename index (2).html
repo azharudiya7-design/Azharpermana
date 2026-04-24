@@ -1,0 +1,563 @@
+<!-- ✅ Portfolio Background Putih + Clean + Colorful + Efek Premium -->
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azharuddiya Permana Putra | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; overflow-x: hidden; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #06b6d4, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .animated-blob {
+            filter: blur(40px);
+            z-index: -1;
+            animation: blob-float 15s infinite alternate;
+        }
+
+        @keyframes blob-float {
+            0% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0, 0) scale(1); }
+        }
+
+        .profile-border {
+            position: relative;
+            padding: 8px;
+            background: linear-gradient(135deg, #06b6d4, #8b5cf6, #ec4899);
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: profile-morph 8s ease-in-out infinite;
+        }
+
+        @keyframes profile-morph {
+            0% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+            100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+        }
+
+        .magnetic-btn { transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .magnetic-btn:hover { transform: scale(1.05); }
+
+        .app-widget {
+            transition: all 0.5s ease;
+            transform-style: preserve-3d;
+        }
+        .app-widget:hover {
+            transform: perspective(1000px) rotateY(15deg) rotateX(10deg);
+        }
+
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 5px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: white;
+            border: 4px solid currentColor;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Subtle Background Blobs -->
+    <div class="fixed top-0 left-0 w-full h-full pointer-events-none overflow-hidden -z-10">
+        <div class="animated-blob absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-cyan-100/50 rounded-full"></div>
+        <div class="animated-blob absolute bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-purple-100/50 rounded-full" style="animation-delay: -5s;"></div>
+        <div class="animated-blob absolute top-[40%] right-[10%] w-[300px] h-[300px] bg-pink-100/40 rounded-full" style="animation-delay: -10s;"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-extrabold tracking-tighter gradient-text">AP.</div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#home" class="hover:text-cyan-500 transition-colors">Beranda</a>
+                <a href="#about" class="hover:text-purple-500 transition-colors">Tentang</a>
+                <a href="#skills" class="hover:text-pink-500 transition-colors">Kemampuan</a>
+                <a href="#experience" class="hover:text-emerald-500 transition-colors">Pengalaman</a>
+                <a href="#contact" class="hover:text-amber-500 transition-colors">Kontak</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="mailto:Azharudiya7@gmail.com" class="bg-slate-900 text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-800 transition-all shadow-lg shadow-slate-200">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-cyan-600 text-xs font-bold uppercase tracking-widest mb-6">
+                    Engineering Management Student
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Halo, Saya <br>
+                    <span class="gradient-text">Azharuddiya</span>
+                </h1>
+                <p class="text-xl text-slate-500 mb-8 max-w-lg leading-relaxed">
+                    Saya adalah <span id="typing" class="font-semibold text-slate-800"></span><br>
+                    Berfokus pada optimasi sistem, integrasi teknologi, dan manajemen operasional di industri logistik.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="magnetic-btn bg-slate-900 text-white px-8 py-4 rounded-2xl font-bold shadow-xl flex items-center gap-2 group">
+                        Lihat Proyek <i data-lucide="arrow-up-right" class="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
+                    </button>
+                    <button class="magnetic-btn bg-white text-slate-900 border-2 border-slate-100 px-8 py-4 rounded-2xl font-bold hover:bg-slate-50 transition-all">
+                        Unduh CV
+                    </button>
+                </div>
+                <div class="mt-12 flex items-center space-x-6">
+                    <div class="flex -space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 border-2 border-white flex items-center justify-center text-white"><i data-lucide="check" class="w-4 h-4"></i></div>
+                        <div class="w-10 h-10 rounded-full bg-cyan-500 border-2 border-white flex items-center justify-center text-white"><i data-lucide="zap" class="w-4 h-4"></i></div>
+                        <div class="w-10 h-10 rounded-full bg-purple-500 border-2 border-white flex items-center justify-center text-white"><i data-lucide="star" class="w-4 h-4"></i></div>
+                    </div>
+                    <p class="text-sm text-slate-400 font-medium tracking-wide">APERTI BUMN Scholar & Duta Kampus ULBI</p>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end" data-aos="zoom-in">
+                <div class="relative">
+                    <div class="profile-border w-72 h-72 md:w-96 md:h-96 flex items-center justify-center overflow-hidden">
+                        <img src="WhatsApp Image 2026-04-24 at 20.58.08.jpeg" alt="Azharuddiya" class="w-full h-full object-cover rounded-[inherit]">
+                    </div>
+                    <!-- Stats Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 glass p-5 rounded-3xl shadow-xl animate-bounce" style="animation-duration: 3s;">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-amber-100 flex items-center justify-center text-amber-600">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Achievement</p>
+                                <p class="text-sm font-bold">Face of Putra ULBI</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="py-24 px-6 bg-slate-50/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="grid grid-cols-2 gap-4" data-aos="fade-up">
+                    <div class="space-y-4 pt-12">
+                        <div class="h-64 glass rounded-[40px] flex flex-col items-center justify-center text-center p-6 card-hover transition-all duration-500 border-emerald-100">
+                            <i data-lucide="target" class="w-12 h-12 text-emerald-500 mb-4"></i>
+                            <h3 class="font-bold">Optimasi Sistem</h3>
+                        </div>
+                        <div class="h-48 glass rounded-[40px] flex flex-col items-center justify-center text-center p-6 card-hover transition-all duration-500 border-cyan-100">
+                            <i data-lucide="cpu" class="w-12 h-12 text-cyan-500 mb-4"></i>
+                            <h3 class="font-bold">Integrasi Teknologi</h3>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="h-48 glass rounded-[40px] flex flex-col items-center justify-center text-center p-6 card-hover transition-all duration-500 border-purple-100">
+                            <i data-lucide="box" class="w-12 h-12 text-purple-500 mb-4"></i>
+                            <h3 class="font-bold">Logistik</h3>
+                        </div>
+                        <div class="h-64 glass rounded-[40px] flex flex-col items-center justify-center text-center p-6 card-hover transition-all duration-500 border-pink-100">
+                            <i data-lucide="users" class="w-12 h-12 text-pink-500 mb-4"></i>
+                            <h3 class="font-bold">Kolaboratif</h3>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-4xl font-extrabold mb-8">Eksplorasi Melalui <span class="text-cyan-500">Teknik</span> & <span class="text-purple-500">Strategi</span></h2>
+                    <p class="text-lg text-slate-500 leading-relaxed mb-6">
+                        Sebagai mahasiswa Manajemen Rekayasa di Universitas Logistik dan Bisnis Internasional (ULBI), saya menggabungkan kedisiplinan teknik dengan ketajaman strategi manajemen.
+                    </p>
+                    <p class="text-lg text-slate-500 leading-relaxed mb-8">
+                        Saya memiliki ketertarikan kuat dalam memecahkan masalah kompleks. Dengan pendekatan yang adaptif, saya siap berkontribusi dalam lingkungan kerja yang dinamis, khususnya di sektor industri logistik dan operasional.
+                    </p>
+                    <div class="flex gap-8">
+                        <div>
+                            <p class="text-3xl font-black text-slate-900">2024</p>
+                            <p class="text-sm text-slate-400 font-medium">Scholarship Year</p>
+                        </div>
+                        <div class="w-px h-12 bg-slate-200"></div>
+                        <div>
+                            <p class="text-3xl font-black text-slate-900">S1</p>
+                            <p class="text-sm text-slate-400 font-medium">Manajemen Rekayasa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-extrabold mb-4">Keahlian & <span class="gradient-text">Kemampuan</span></h2>
+                <p class="text-slate-500">Kombinasi antara kematangan interpersonal dan penguasaan teknis.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Soft Skills -->
+                <div>
+                    <h3 class="text-xl font-bold mb-8 flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-lg bg-pink-100 text-pink-500 flex items-center justify-center"><i data-lucide="message-circle" class="w-4 h-4"></i></span>
+                        Soft Skills
+                    </h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div class="p-6 rounded-3xl border border-slate-100 hover:border-pink-200 hover:bg-pink-50/30 transition-all group" data-aos="fade-up" data-aos-delay="100">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-white shadow-md flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <i data-lucide="megaphone" class="text-pink-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Komunikasi Efektif</h4>
+                                    <p class="text-sm text-slate-500">Mampu menyampaikan gagasan secara jelas dan persuasif.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 rounded-3xl border border-slate-100 hover:border-purple-200 hover:bg-purple-50/30 transition-all group" data-aos="fade-up" data-aos-delay="200">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-white shadow-md flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <i data-lucide="users-2" class="text-purple-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Kolaborasi Tim</h4>
+                                    <p class="text-sm text-slate-500">Bekerjasama untuk mencapai tujuan bersama secara sinergis.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 rounded-3xl border border-slate-100 hover:border-cyan-200 hover:bg-cyan-50/30 transition-all group" data-aos="fade-up" data-aos-delay="300">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-white shadow-md flex items-center justify-center group-hover:scale-110 transition-transform">
+                                    <i data-lucide="refresh-cw" class="text-cyan-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Cepat Beradaptasi</h4>
+                                    <p class="text-sm text-slate-500">Fleksibel dalam menghadapi perubahan lingkungan kerja.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hard Skills / Apps -->
+                <div>
+                    <h3 class="text-xl font-bold mb-8 flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-500 flex items-center justify-center"><i data-lucide="terminal" class="w-4 h-4"></i></span>
+                        Technical & Software
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- AutoCAD Widget -->
+                        <div class="app-widget p-6 rounded-[32px] bg-white border border-slate-100 shadow-sm flex flex-col items-center text-center group" data-aos="zoom-in">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500 to-orange-600 p-3 shadow-lg shadow-red-200 mb-4 group-hover:-translate-y-2 transition-transform">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Autodesk_AutoCAD_logo.svg" alt="AutoCAD" class="w-full h-full brightness-0 invert">
+                            </div>
+                            <h4 class="font-bold">AutoCAD</h4>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase mt-1">2D & 3D Drafting</p>
+                        </div>
+                        <!-- SketchUp Widget -->
+                        <div class="app-widget p-6 rounded-[32px] bg-white border border-slate-100 shadow-sm flex flex-col items-center text-center group" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-600 to-blue-400 p-3 shadow-lg shadow-blue-200 mb-4 group-hover:-translate-y-2 transition-transform">
+                                <i data-lucide="layers" class="w-full h-full text-white"></i>
+                            </div>
+                            <h4 class="font-bold">SketchUp</h4>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase mt-1">3D Modeling</p>
+                        </div>
+                        <!-- Vensim Widget -->
+                        <div class="app-widget p-6 rounded-[32px] bg-white border border-slate-100 shadow-sm flex flex-col items-center text-center group" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-600 p-3 shadow-lg shadow-slate-200 mb-4 group-hover:-translate-y-2 transition-transform">
+                                <i data-lucide="activity" class="w-full h-full text-white"></i>
+                            </div>
+                            <h4 class="font-bold">Vensim</h4>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase mt-1">System Dynamics</p>
+                        </div>
+                        <!-- Office Widget -->
+                        <div class="app-widget p-6 rounded-[32px] bg-white border border-slate-100 shadow-sm flex flex-col items-center text-center group" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-600 to-emerald-400 p-3 shadow-lg shadow-emerald-200 mb-4 group-hover:-translate-y-2 transition-transform">
+                                <i data-lucide="file-spreadsheet" class="w-full h-full text-white"></i>
+                            </div>
+                            <h4 class="font-bold">MS Office</h4>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase mt-1">Word & Excel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-24 px-6 bg-slate-50/50 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-extrabold mb-4">Jejak <span class="text-purple-500">Pendidikan</span></h2>
+                <p class="text-slate-500">Perjalanan akademis dan pengembangan diri.</p>
+            </div>
+
+            <div class="relative max-w-3xl mx-auto">
+                <div class="absolute left-0 md:left-1/2 transform md:-translate-x-px top-0 h-full w-0.5 bg-slate-200"></div>
+                
+                <!-- Education Item 1 -->
+                <div class="relative mb-16" data-aos="fade-right">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right">
+                            <div class="glass p-8 rounded-[32px] border-emerald-100 shadow-sm inline-block w-full">
+                                <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-xs font-bold mb-4">2024 - Sekarang</span>
+                                <h3 class="text-xl font-bold">Universitas Logistik dan Bisnis Internasional (ULBI)</h3>
+                                <p class="text-slate-600 mt-2 font-medium italic">S1 Manajemen Rekayasa (Engineering Management)</p>
+                            </div>
+                        </div>
+                        <div class="absolute left-[-9px] md:left-1/2 md:-ml-[9px] w-[18px] h-[18px] bg-white border-4 border-emerald-500 rounded-full z-10 hidden md:block"></div>
+                        <div class="md:w-1/2 md:pl-12"></div>
+                    </div>
+                </div>
+
+                <!-- Education Item 2 -->
+                <div class="relative mb-16" data-aos="fade-left">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2"></div>
+                        <div class="absolute left-[-9px] md:left-1/2 md:-ml-[9px] w-[18px] h-[18px] bg-white border-4 border-cyan-500 rounded-full z-10 hidden md:block"></div>
+                        <div class="md:w-1/2 md:pl-12">
+                            <div class="glass p-8 rounded-[32px] border-cyan-100 shadow-sm inline-block w-full">
+                                <span class="inline-block px-3 py-1 rounded-full bg-cyan-50 text-cyan-600 text-xs font-bold mb-4">2021 - 2024</span>
+                                <h3 class="text-xl font-bold">SMA 4 Sukabumi</h3>
+                                <p class="text-slate-600 mt-2 font-medium italic">Jurusan IPA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-extrabold mb-4">Prestasi & <span class="text-pink-500">Pencapaian</span></h2>
+                    <p class="text-slate-500">Dedikasi dan kontribusi yang telah diakui.</p>
+                </div>
+                <div class="flex gap-4" data-aos="fade-left">
+                    <div class="w-12 h-12 rounded-full bg-slate-50 border border-slate-100 flex items-center justify-center text-slate-400">
+                        <i data-lucide="chevron-left"></i>
+                    </div>
+                    <div class="w-12 h-12 rounded-full bg-slate-900 flex items-center justify-center text-white shadow-lg">
+                        <i data-lucide="chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Achievement Card 1 -->
+                <div class="p-8 glass rounded-[40px] border-amber-100 card-hover transition-all group" data-aos="fade-up">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center mb-6 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                        <i data-lucide="trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 leading-tight">Juara Utama Duta Kampus ULBI</h3>
+                    <p class="text-slate-500 text-sm mb-4">Terpilih sebagai Face of Putra ULBI mewakili citra dan prestasi universitas.</p>
+                    <p class="text-xs font-bold text-amber-600 uppercase tracking-widest">Main Winner</p>
+                </div>
+
+                <!-- Achievement Card 2 -->
+                <div class="p-8 glass rounded-[40px] border-purple-100 card-hover transition-all group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-50 text-purple-500 flex items-center justify-center mb-6 group-hover:bg-purple-500 group-hover:text-white transition-all">
+                        <i data-lucide="star"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 leading-tight">Full Scholarship Awardee</h3>
+                    <p class="text-slate-500 text-sm mb-4">Penerima beasiswa penuh dari APERTI BUMN 2024 melalui seleksi ketat nasional.</p>
+                    <p class="text-xs font-bold text-purple-600 uppercase tracking-widest">Scholarship</p>
+                </div>
+
+                <!-- Achievement Card 3 -->
+                <div class="p-8 glass rounded-[40px] border-cyan-100 card-hover transition-all group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 rounded-2xl bg-cyan-50 text-cyan-500 flex items-center justify-center mb-6 group-hover:bg-cyan-500 group-hover:text-white transition-all">
+                        <i data-lucide="medal"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 leading-tight">KSN Astronomi Kota Sukabumi</h3>
+                    <p class="text-slate-500 text-sm mb-4">Berkompetisi dan berprestasi di tingkat Kota dalam Kompetisi Sains Nasional bidang Astronomi.</p>
+                    <p class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Scientific Contest</p>
+                </div>
+            </div>
+
+            <div class="mt-8 grid md:grid-cols-2 gap-8">
+                <!-- Achievement Card 4 -->
+                <div class="p-8 glass rounded-[40px] border-emerald-100 flex items-center gap-6" data-aos="fade-up">
+                    <div class="w-14 h-14 flex-shrink-0 rounded-2xl bg-emerald-50 text-emerald-500 flex items-center justify-center">
+                        <i data-lucide="user-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold">Anggota Aktif Duta Kampus</h3>
+                        <p class="text-slate-500 text-sm">Universitas Logistik dan Bisnis Internasional</p>
+                    </div>
+                </div>
+                <!-- Achievement Card 5 -->
+                <div class="p-8 glass rounded-[40px] border-pink-100 flex items-center gap-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 flex-shrink-0 rounded-2xl bg-pink-50 text-pink-500 flex items-center justify-center">
+                        <i data-lucide="landmark"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold">Bendahara I OSIS</h3>
+                        <p class="text-slate-500 text-sm">SMA Negeri 4 Sukabumi (2022-2023)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 px-6 bg-slate-900 rounded-[60px] mx-6 mb-12 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-purple-500/20 rounded-full blur-[100px]"></div>
+        <div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-cyan-500/20 rounded-full blur-[80px]"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-extrabold mb-8 leading-tight">Mari Berdiskusi Tentang <span class="gradient-text">Masa Depan</span></h2>
+                    <p class="text-slate-400 text-lg mb-12">Saya selalu terbuka untuk peluang kolaborasi baru, diskusi teknis, atau sekadar berjejaring.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-cyan-400">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 uppercase font-bold">Email Saya</p>
+                                <p class="text-lg font-medium">Azharudiya7@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-purple-400">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 uppercase font-bold">Nomor Telepon</p>
+                                <p class="text-lg font-medium">0821-2469-3196</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-[40px] p-10 text-slate-800" data-aos="fade-left">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-slate-400">Nama</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl bg-slate-50 border-none focus:ring-2 focus:ring-cyan-500 outline-none" placeholder="Jaka Tarub">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-slate-400">Email</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-xl bg-slate-50 border-none focus:ring-2 focus:ring-cyan-500 outline-none" placeholder="jaka@mail.com">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-slate-400">Pesan</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-xl bg-slate-50 border-none focus:ring-2 focus:ring-cyan-500 outline-none resize-none" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-slate-800 transition-all shadow-lg">Kirim Pesan Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="text-2xl font-black gradient-text">AZHARUDDIYA.</div>
+            <p class="text-slate-400 text-sm">&copy; 2024 Azharuddiya Permana Putra. Dibuat dengan penuh dedikasi.</p>
+            <div class="flex items-center space-x-6">
+                <a href="#" class="text-slate-400 hover:text-cyan-500 transition-colors"><i data-lucide="instagram"></i></a>
+                <a href="#" class="text-slate-400 hover:text-purple-500 transition-colors"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="text-slate-400 hover:text-pink-500 transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-out-cubic'
+        });
+
+        // Hero Typing Effect
+        new Typed('#typing', {
+            strings: [
+                'Mahasiswa Manajemen Rekayasa',
+                'Pakar Optimasi Sistem',
+                'Duta Kampus ULBI',
+                'Future Logistics Engineer'
+            ],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true
+        });
+
+        // Magnetic Button Effect (Simple version)
+        document.querySelectorAll('.magnetic-btn').forEach(btn => {
+            btn.addEventListener('mousemove', e => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                btn.style.transform = `scale(1.05) translate(${x * 0.15}px, ${y * 0.15}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = '';
+            });
+        });
+
+        // Form Submit
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Modern UI feedback placeholder
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Pesan Terkirim! ✅';
+            btn.classList.add('bg-emerald-500');
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.remove('bg-emerald-500');
+                e.target.reset();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
